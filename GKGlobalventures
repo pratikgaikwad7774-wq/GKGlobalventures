@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GK Global Ventures</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: #1a1a1a;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #f9a825;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1600490036275-5e4f9bb7d1cf') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      flex-direction: column;
+    }
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      background: rgba(0,0,0,0.6);
+      padding: 10px 20px;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 20px;
+    }
+    .btn {
+      background: #f9a825;
+      color: black;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      padding: 60px 40px;
+      text-align: center;
+    }
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 260px;
+      padding: 20px;
+      text-align: center;
+      background: #fafafa;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    footer {
+      background: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .contact-info {
+      margin-top: 20px;
+      line-height: 1.8;
+    }
+    .social a {
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 18px;
+      color: #f9a825;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GK Global Ventures</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Connecting India to the World</h2>
+    <p>Premium Spices & Sustainable Goods for Global Markets</p>
+    <a href="#products" class="btn">Explore Products</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>GK Global Ventures is a rising import-export company based in India, delivering premium spices and sustainable products to UAE and global markets. We believe in authenticity, quality, and ethical sourcing.</p>
+  </section>
+
+  <section id="products" class="section">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601455763556-50d6e6aa6282" alt="Turmeric">
+        <h3>Turmeric</h3>
+        <p>Pure, high-curcumin turmeric sourced from Indian farms.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1622525313560-f06120b2c5d1" alt="Clove">
+        <h3>Clove</h3>
+        <p>Aromatic hand-picked cloves for premium quality.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615485737699-6de39b3b1c25" alt="Bay Leaf">
+        <h3>Bay Leaf</h3>
+        <p>Fresh and naturally dried aromatic bay leaves.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1617957741640-4f1d9baf5f64" alt="Paper Bags">
+        <h3>Paper Bags</h3>
+        <p>Eco-friendly, biodegradable, and sustainable paper bags.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1625225199366-2a7e38b3c44e" alt="Copper">
+        <h3>Copper Products</h3>
+        <p>Traditional copper utensils with health benefits.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sustainability" class="section">
+    <h2>Sustainability</h2>
+    <p>We focus on eco-friendly and ethical sourcing. From biodegradable packaging to sustainable farming, GK Global Ventures is committed to a greener future.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p><strong>Phone:</strong> +91 80805 67874</p>
+      <p><strong>Email:</strong> gkglobalventures@gmail.com</p>
+      <p><strong>Location:</strong> India – Serving UAE & Global Markets</p>
+    </div>
+    <div class="social">
+      <a href="https://facebook.com">Facebook</a> |
+      <a href="https://instagram.com">Instagram</a> |
+      <a href="https://linkedin.com">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GK Global Ventures | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
